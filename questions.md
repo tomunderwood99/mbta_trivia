@@ -80,10 +80,10 @@ A fifth choice, `E.`, works the same way. **Lines:** is optional. Separate more 
     **Lines:** Red, Orange
     **Answer: C — Washington and Winter.** *(Note: this is the best fit among the choices, but it's a simplification. The Red Line platform was called "Washington" from 1915, while the Orange Line side actually had two separate platforms — "Winter" and "Summer," from 1908. All three names were consolidated into one "Washington" station in 1967, then renamed "Downtown Crossing" in 1987.)*
 
-15. **Which commuter rail line shares Amtrak's electrified Northeast Corridor, even though its own trains are still diesel?**
-    A. Fairmount Line  B. Providence/Stoughton Line  C. Franklin Line  D. Needham Line
-    **Lines:** Commuter Rail, Providence/Stoughton
-    **Answer: B — Providence/Stoughton Line.** Amtrak runs electric trains under the catenary. MBTA trains on the Providence section are still diesel locomotives on that same track. The Stoughton branch is diesel too and leaves the corridor at Canton Junction. The T is buying battery-electric locomotives that would use these wires, but they are not in service.
+15. **Which commuter rail line runs on Amtrak's electrified Northeast Corridor for most of its route, even though its own trains are diesel?**
+   A. Fairmount Line  B. Providence/Stoughton Line  C. Franklin Line  D. Needham Line
+   **Lines:** Commuter Rail, Providence/Stoughton
+   **Answer: B — Providence/Stoughton Line.** Its trains run under Amtrak's catenary for nearly the whole trip to Providence, and the Stoughton branch splits off at Canton Junction. Franklin and Needham trains also use the corridor, but only for the inner stretch into South Station (from Readville and Forest Hills respectively) before they branch onto unelectrified track. Fairmount uses its own route. In October 2026 the MBTA approved an order for dual-mode battery/catenary locomotives intended for this line, but they are not in service yet.
 
 16. **How often does commuter rail run to Foxboro station?**
     A. Regular weekday trips, plus separate special event trains  B. Overnight only  C. 24/7  D. Special event trains only, on no regular schedule
@@ -185,12 +185,12 @@ A fifth choice, `E.`, works the same way. **Lines:** is optional. Separate more 
 36. **Which subway line covers the most total route distance?**
     A. Red Line  B. Orange Line  C. Blue Line  D. Green Line
     **Lines:** Red, Orange, Blue, Green
-    **Answer: D — Green Line.** The Green Line is about 26.7 miles across its branches. The Red Line is about 11.5 miles from Alewife to Ashmont and about 17.5 miles from Alewife to Braintree, about 22.5 miles combined. Orange is about 11 miles and Blue about 6.
+    **Answer: D — Green Line.** Counting all branches, the Green Line is about 26–27 miles. The Red Line is about 21 miles of unduplicated route (Alewife–Ashmont and Alewife–Braintree share the trunk). Orange is about 11 miles and Blue about 6.
 
-37. **Which Orange Line station near the Theater District is known for having unusually narrow platforms?**
-    A. Tufts Medical Center  B. Chinatown  C. Back Bay  D. Downtown Crossing
-    **Lines:** Orange
-    **Answer: B — Chinatown.** A legacy of the tunnel's original early-1900s construction.
+37. **Chinatown station on the Orange Line opened in 1908 with separately named platforms. What was the whole station called from 1967 until it became Chinatown in 1987?**
+   A. Essex  B. Boylston  C. Summer  D. Milk
+   **Lines:** Orange, Silver
+   **Answer: A — Essex.** It opened as Boylston Street (southbound) and Essex (northbound). In 1967 the whole station became Essex, partly to avoid confusion with the Green Line's Boylston station nearby. The name changed to Chinatown in 1987.
 
 38. **Which Orange Line/Green Line station takes its name from a historic marketplace that once operated in the area?**
     A. Haymarket  B. North Station  C. Bowdoin  D. State  E. Government Center
@@ -221,10 +221,10 @@ A fifth choice, `E.`, works the same way. **Lines:** is optional. Separate more 
     A. About 50  B. About 100  C. About 175  D. About 300
     **Answer: C — About 175.** The district was 175 communities by 1999 and 176 after Bourne joined in 2016. The FY2026 MBTA Advisory Board report counts 178 cities and towns, so "about 175" is still the right choice among these options.
 
-44. **Which Silver Line route, extended in 2018, became notable for using a newly built dedicated bus bridge across a river?**
-    A. SL1  B. SL2  C. SL3  D. SL4
-    **Lines:** Silver
-    **Answer: C — SL3.** Extended service to Chelsea using a new busway and bridge over the Chelsea Creek.
+44. **Which Silver Line route, launched in 2018, runs on a dedicated busway through Chelsea?**
+   A. SL1  B. SL2  C. SL3  D. SL4
+   **Lines:** Silver
+   **Answer: C — SL3.** Service began April 21, 2018, using a 1.3-mile exclusive busway with four new stations in Chelsea. On the way it crosses Chelsea Creek on the Chelsea Street Bridge, a lift bridge shared with ordinary road traffic. It opens for boats and can delay buses.
 
 45. **Which Orange Line station is home to the line's primary maintenance and repair yard?**
     A. Wellington  B. Sullivan Square  C. Oak Grove  D. Malden Center
@@ -270,9 +270,9 @@ A fifth choice, `E.`, works the same way. **Lines:** is optional. Separate more 
     A. CitiBike  B. Bluebikes  C. Spin  D. HarborBike
     **Answer: B — Bluebikes.** Formerly known as Hubway.
 
-54. **Before it was discontinued in 2023, what was the paper, magnetic-stripe fare ticket called — the disposable counterpart to the reusable plastic CharlieCard?**
-    A. CharlieTicket  B. FareCard  C. QuickPass  D. RideSlip
-    **Answer: A — CharlieTicket.** It could hold stored value or a pass and be used for many rides, so it was not a single-use ticket. Those insertable tickets were phased out in 2023. The name CharlieTicket now refers to a tappable plastic ticket, and the newer fare system also uses a short-term paper "temporary Charlie Card."
+54. **Until the old version was discontinued in 2023, what was the paper, magnetic-stripe fare ticket inserted into fare gates, the counterpart to the reusable plastic CharlieCard?**
+   A. CharlieTicket  B. FareCard  C. QuickPass  D. RideSlip
+   **Answer: A — CharlieTicket.** It could hold stored value or a pass and be reused. The insertable version was discontinued in summer 2023. The name lives on for a newer tappable ticket that has no magnetic stripe.
 
 55. **The MBTA maintains its own dedicated police force with jurisdiction across the system. What is it generally known as?**
     A. MBTA Transit Police  B. Massachusetts State Police, Rail Division  C. Boston Metro Police  D. Commonwealth Security Force
@@ -284,9 +284,9 @@ A fifth choice, `E.`, works the same way. **Lines:** is optional. Separate more 
     **Answer: B — Mystic River.**
 
 57. **Which MBTA commuter rail line has all of its stations inside Boston, unlike the rest of the network?**
-    A. Franklin Line  B. Fairmount Line  C. Needham Line  D. Greenbush Line
-    **Lines:** Commuter Rail, Fairmount
-    **Answer: B — Fairmount Line.** Every stop from South Station to Readville is in Boston. The tracks clip a short stretch of Milton, including the site of the former Glenwood station, but there is no Milton stop. No other commuter rail line keeps every station in Boston.
+   A. Franklin Line  B. Fairmount Line  C. Needham Line  D. Greenbush Line
+   **Lines:** Commuter Rail, Fairmount
+   **Answer: B — Fairmount Line.** Every stop from South Station to Readville is in Boston. The tracks briefly pass through a short stretch of Milton, but there is no Milton station. No other commuter rail line keeps every station in Boston.
 
 58. **The Green Line D Branch was converted from a heavy commuter rail line to light rail in which decade, making it one of the earliest such conversions in the US?**
     A. 1930s  B. 1950s  C. 1970s  D. 1990s
